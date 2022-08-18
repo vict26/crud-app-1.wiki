@@ -22,3 +22,6 @@ https://getbootstrap.com/docs/4.3/getting-started/introduction/
 React documentation:
 https://reactjs.org/docs/web-components.html
 
+...
+
+vict26 dev
